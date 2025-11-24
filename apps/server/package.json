@@ -59,7 +59,7 @@
     "@types/bun": "^1.2.21",
     "@types/decompress": "^4.2.7",
     "@types/jsonwebtoken": "^9.0.10",
-    "@types/node": "^24.3.1",
+    "@types/node": "^24.10.1",
     "drizzle-kit": "^0.31.4",
     "eslint": "^9.35.0",
     "jiti": "^2.5.1",
